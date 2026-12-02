@@ -1,0 +1,4 @@
+interface:
+  display_name: "招中标、合同与拟在建信息查询"
+  short_description: "调用世舶招投标API查询招中标、合同和拟在建项目信息"
+  default_prompt: "使用 $baobiao-api-overview 查询招中标、合同或拟在建项目信息，并补充详情与来源。"
